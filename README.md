@@ -1,4 +1,4 @@
-# Jobby — Zero-Cost LoopCV Replica for India
+# Jobby — Zero-Cost India
 
 Jobby is a multi-loop job application and template email outreach platform built for Indian job portals and company career pages, hosted entirely on free-tier infrastructure.
 
